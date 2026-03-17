@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Progress - StudyPlanner</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Navigation Bar -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <a href="index.html">📚 StudyPlanner</a>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="planner.html">Planner</a></li>
+                <li><a href="progress.html" class="active">Progress</a></li>
+                <li><a href="login.html" id="loginLink">Login</a></li>
+                <li><a href="signup.html" id="signupLink">Signup</a></li>
+            </ul>
+            <!-- Dark Mode Toggle -->
+            <button class="theme-toggle" id="themeToggle">🌙</button>
+            <div class="hamburger" id="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Main Content -->
+    <div class="container">
+        <section class="progress-section-main">
+            <div class="progress-header-main">
+                <h1>📊 Your Study Progress</h1>
+                <p>Track your productivity and achievements</p>
+            </div>
+
+            <!-- Overall Progress Card -->
+            <div class="progress-card">
+                <div class="card-header">
+                    <h2>Overall Progress</h2>
+                    <span class="progress-percentage" id="overallPercent">0%</span>
+                </div>
+                <div class="progress-bar-large">
+                    <div class="progress-fill-large" id="progressFillLarge" style="width: 0%;"></div>
+                </div>
+                <p class="progress-text" id="progressText">Complete your first task to start tracking progress</p>
+            </div>
+
+            <!-- Stats Grid -->
+            <div class="progress-stats-grid">
+                <div class="progress-stat-card">
+                    <div class="stat-icon">📝</div>
+                    <div class="stat-info">
+                        <p class="stat-label">Total Tasks</p>
+                        <p class="stat-number" id="statsTotal">0</p>
+                    </div>
+                </div>
+                <div class="progress-stat-card">
+                    <div class="stat-icon">✅</div>
+                    <div class="stat-info">
+                        <p class="stat-label">Completed</p>
+                        <p class="stat-number" id="statsCompleted">0</p>
+                    </div>
+                </div>
+                <div class="progress-stat-card">
+                    <div class="stat-icon">⏳</div>
+                    <div class="stat-info">
+                        <p class="stat-label">Pending</p>
+                        <p class="stat-number" id="statsPending">0</p>
+                    </div>
+                </div>
+                <div class="progress-stat-card">
+                    <div class="stat-icon">🎯</div>
+                    <div class="stat-info">
+                        <p class="stat-label">Completion Rate</p>
+                        <p class="stat-number" id="statsRate">0%</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Completed Tasks Section -->
+            <div class="completed-tasks-section">
+                <h2>✨ Completed Tasks</h2>
+                <div id="completedTasksList" class="completed-tasks-list">
+                    <!-- Completed tasks will be listed here -->
+                </div>
+                <div id="noCompletedState" class="empty-state">
+                    <p>🎯 No completed tasks yet. Start completing tasks to see them here!</p>
+                </div>
+            </div>
+
+            <!-- Achievement Section -->
+            <div class="achievement-section">
+                <h2>🏆 Achievements</h2>
+                <div class="achievements-grid">
+                    <div class="achievement" id="achievement1">
+                        <div class="achievement-icon">🌟</div>
+                        <p>First Task</p>
+                        <small>Complete 1 task</small>
+                    </div>
+                    <div class="achievement" id="achievement5">
+                        <div class="achievement-icon">⭐</div>
+                        <p>Task Master</p>
+                        <small>Complete 5 tasks</small>
+                    </div>
+                    <div class="achievement" id="achievement10">
+                        <div class="achievement-icon">🔥</div>
+                        <p>Study Streak</p>
+                        <small>Complete 10 tasks</small>
+                    </div>
+                    <div class="achievement" id="achievement25">
+                        <div class="achievement-icon">👑</div>
+                        <p>Study Champion</p>
+                        <small>Complete 25 tasks</small>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-section">
+                <h4>StudyPlanner</h4>
+                <p>Your personal study companion</p>
+            </div>
+            <div class="footer-section">
+                <h4>Quick Links</h4>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h4>Connect</h4>
+                <div class="social-links">
+                    <a href="https://linkedin.com" target="_blank">LinkedIn</a>
+                    <a href="https://github.com" target="_blank">GitHub</a>
+                    <a href="mailto:contact@studyplanner.com">Email</a>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 StudyPlanner. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
