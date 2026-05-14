@@ -1,0 +1,494 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Premium eCommerce platform with curated products and amazing deals">
+    <title>ShopHub - Your Premium Online Store</title>
+    
+    <!-- CSS Stylesheets -->
+    <link rel="stylesheet" href="css/reset.css">
+    <link rel="stylesheet" href="css/variables.css">
+    <link rel="stylesheet" href="css/utilities.css">
+    <link rel="stylesheet" href="css/header.css">
+    <link rel="stylesheet" href="css/footer.css">
+    <link rel="stylesheet" href="css/home.css">
+    
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Poppins:wght@600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Header / Navigation -->
+    <header class="header">
+        <div class="header__container">
+            <!-- Logo -->
+            <div class="logo">
+                <a href="/" class="logo__link">
+                    <svg class="logo__icon" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M3 7v10a2 2 0 002 2h14a2 2 0 002-2V7" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                        <path d="M3 7h18M8 7V5a2 2 0 012-2h4a2 2 0 012 2v2" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                        <circle cx="12" cy="13" r="2" fill="currentColor"/>
+                    </svg>
+                    <span class="logo__text">ShopHub</span>
+                </a>
+            </div>
+
+            <!-- Navigation Menu -->
+            <nav class="nav">
+                <ul class="nav__list">
+                    <li class="nav__item"><a href="#" class="nav__link nav__link--active">Home</a></li>
+                    <li class="nav__item"><a href="product-listing.html" class="nav__link">Shop</a></li>
+                    <li class="nav__item"><a href="#" class="nav__link">Categories</a></li>
+                    <li class="nav__item"><a href="#" class="nav__link">About</a></li>
+                </ul>
+            </nav>
+
+            <!-- Search Bar -->
+            <div class="search-bar">
+                <input 
+                    type="text" 
+                    class="search-bar__input" 
+                    placeholder="Search products..." 
+                    aria-label="Search products"
+                >
+                <button class="search-bar__btn" aria-label="Submit search">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <circle cx="11" cy="11" r="8"></circle>
+                        <path d="m21 21-4.35-4.35"></path>
+                    </svg>
+                </button>
+            </div>
+
+            <!-- Right Actions -->
+            <div class="header__actions">
+                <button class="icon-btn" aria-label="User account">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path>
+                        <circle cx="12" cy="7" r="4"></circle>
+                    </svg>
+                </button>
+                <button class="icon-btn icon-btn--badge" aria-label="Shopping cart">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <circle cx="9" cy="21" r="1"></circle>
+                        <circle cx="20" cy="21" r="1"></circle>
+                        <path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"></path>
+                    </svg>
+                    <span class="badge" aria-label="3 items in cart">3</span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="main">
+        <!-- Hero Section -->
+        <section class="hero">
+            <div class="hero__container">
+                <div class="hero__content">
+                    <h1 class="hero__title">Discover Your Perfect Style</h1>
+                    <p class="hero__subtitle">Explore thousands of premium products handpicked just for you. Get exclusive deals and save up to 50% on selected items.</p>
+                    <div class="hero__actions">
+                        <button class="btn btn--primary">Shop Now</button>
+                        <button class="btn btn--secondary">Explore More</button>
+                    </div>
+                </div>
+                <div class="hero__image">
+                    <img src="assets/images/hero-banner.jpg" alt="Featured products showcase" class="hero__img">
+                </div>
+            </div>
+        </section>
+
+        <!-- Categories Section -->
+        <section class="categories">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title">Shop by Category</h2>
+                    <p class="section-subtitle">Browse our collection of carefully curated categories</p>
+                </div>
+                <div class="categories__grid">
+                    <!-- Category Card 1 -->
+                    <div class="category-card">
+                        <div class="category-card__image">
+                            <img src="assets/images/category-electronics.jpg" alt="Electronics">
+                        </div>
+                        <h3 class="category-card__title">Electronics</h3>
+                        <a href="#" class="category-card__link">
+                            View Products
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <polyline points="9 18 15 12 9 6"></polyline>
+                            </svg>
+                        </a>
+                    </div>
+
+                    <!-- Category Card 2 -->
+                    <div class="category-card">
+                        <div class="category-card__image">
+                            <img src="assets/images/category-fashion.jpg" alt="Fashion">
+                        </div>
+                        <h3 class="category-card__title">Fashion</h3>
+                        <a href="#" class="category-card__link">
+                            View Products
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <polyline points="9 18 15 12 9 6"></polyline>
+                            </svg>
+                        </a>
+                    </div>
+
+                    <!-- Category Card 3 -->
+                    <div class="category-card">
+                        <div class="category-card__image">
+                            <img src="assets/images/category-home.jpg" alt="Home & Garden">
+                        </div>
+                        <h3 class="category-card__title">Home & Garden</h3>
+                        <a href="#" class="category-card__link">
+                            View Products
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <polyline points="9 18 15 12 9 6"></polyline>
+                            </svg>
+                        </a>
+                    </div>
+
+                    <!-- Category Card 4 -->
+                    <div class="category-card">
+                        <div class="category-card__image">
+                            <img src="assets/images/category-sports.jpg" alt="Sports & Outdoors">
+                        </div>
+                        <h3 class="category-card__title">Sports & Outdoors</h3>
+                        <a href="#" class="category-card__link">
+                            View Products
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <polyline points="9 18 15 12 9 6"></polyline>
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Featured Products Section -->
+        <section class="featured-products">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title">Featured Products</h2>
+                    <p class="section-subtitle">Handpicked items selected just for you</p>
+                </div>
+
+                <div class="products-grid">
+                    <!-- Product Card 1 -->
+                    <div class="product-card">
+                        <div class="product-card__image-wrapper">
+                            <img src="assets/images/product-1.jpg" alt="Premium Wireless Headphones" class="product-card__image">
+                            <span class="product-card__badge">New</span>
+                        </div>
+                        <div class="product-card__content">
+                            <h3 class="product-card__title">Premium Wireless Headphones</h3>
+                            <p class="product-card__category">Electronics</p>
+                            <div class="product-card__rating">
+                                <span class="rating-stars">★★★★★</span>
+                                <span class="rating-count">(128)</span>
+                            </div>
+                            <div class="product-card__footer">
+                                <div class="product-card__prices">
+                                    <span class="product-card__price">$199.99</span>
+                                </div>
+                                <button class="btn btn--sm btn--primary">Add to Cart</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Product Card 2 -->
+                    <div class="product-card">
+                        <div class="product-card__image-wrapper">
+                            <img src="assets/images/product-2.jpg" alt="Classic Analog Watch" class="product-card__image">
+                            <span class="product-card__badge product-card__badge--sale">-30%</span>
+                        </div>
+                        <div class="product-card__content">
+                            <h3 class="product-card__title">Classic Analog Watch</h3>
+                            <p class="product-card__category">Accessories</p>
+                            <div class="product-card__rating">
+                                <span class="rating-stars">★★★★☆</span>
+                                <span class="rating-count">(95)</span>
+                            </div>
+                            <div class="product-card__footer">
+                                <div class="product-card__prices">
+                                    <span class="product-card__price">$69.99</span>
+                                    <span class="product-card__price-original">$99.99</span>
+                                </div>
+                                <button class="btn btn--sm btn--primary">Add to Cart</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Product Card 3 -->
+                    <div class="product-card">
+                        <div class="product-card__image-wrapper">
+                            <img src="assets/images/product-3.jpg" alt="Comfortable Running Shoes" class="product-card__image">
+                            <span class="product-card__badge">Hot</span>
+                        </div>
+                        <div class="product-card__content">
+                            <h3 class="product-card__title">Comfortable Running Shoes</h3>
+                            <p class="product-card__category">Fashion</p>
+                            <div class="product-card__rating">
+                                <span class="rating-stars">★★★★★</span>
+                                <span class="rating-count">(234)</span>
+                            </div>
+                            <div class="product-card__footer">
+                                <div class="product-card__prices">
+                                    <span class="product-card__price">$89.99</span>
+                                </div>
+                                <button class="btn btn--sm btn--primary">Add to Cart</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Product Card 4 -->
+                    <div class="product-card">
+                        <div class="product-card__image-wrapper">
+                            <img src="assets/images/product-4.jpg" alt="Stainless Steel Water Bottle" class="product-card__image">
+                            <span class="product-card__badge product-card__badge--sale">-25%</span>
+                        </div>
+                        <div class="product-card__content">
+                            <h3 class="product-card__title">Stainless Steel Water Bottle</h3>
+                            <p class="product-card__category">Sports</p>
+                            <div class="product-card__rating">
+                                <span class="rating-stars">★★★★★</span>
+                                <span class="rating-count">(187)</span>
+                            </div>
+                            <div class="product-card__footer">
+                                <div class="product-card__prices">
+                                    <span class="product-card__price">$44.99</span>
+                                    <span class="product-card__price-original">$59.99</span>
+                                </div>
+                                <button class="btn btn--sm btn--primary">Add to Cart</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Product Card 5 -->
+                    <div class="product-card">
+                        <div class="product-card__image-wrapper">
+                            <img src="assets/images/product-5.jpg" alt="Smart Phone Stand" class="product-card__image">
+                            <span class="product-card__badge">New</span>
+                        </div>
+                        <div class="product-card__content">
+                            <h3 class="product-card__title">Smart Phone Stand</h3>
+                            <p class="product-card__category">Accessories</p>
+                            <div class="product-card__rating">
+                                <span class="rating-stars">★★★★☆</span>
+                                <span class="rating-count">(67)</span>
+                            </div>
+                            <div class="product-card__footer">
+                                <div class="product-card__prices">
+                                    <span class="product-card__price">$24.99</span>
+                                </div>
+                                <button class="btn btn--sm btn--primary">Add to Cart</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Product Card 6 -->
+                    <div class="product-card">
+                        <div class="product-card__image-wrapper">
+                            <img src="assets/images/product-6.jpg" alt="Portable Power Bank" class="product-card__image">
+                            <span class="product-card__badge product-card__badge--sale">-40%</span>
+                        </div>
+                        <div class="product-card__content">
+                            <h3 class="product-card__title">Portable Power Bank</h3>
+                            <p class="product-card__category">Electronics</p>
+                            <div class="product-card__rating">
+                                <span class="rating-stars">★★★★★</span>
+                                <span class="rating-count">(312)</span>
+                            </div>
+                            <div class="product-card__footer">
+                                <div class="product-card__prices">
+                                    <span class="product-card__price">$34.99</span>
+                                    <span class="product-card__price-original">$59.99</span>
+                                </div>
+                                <button class="btn btn--sm btn--primary">Add to Cart</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Product Card 7 -->
+                    <div class="product-card">
+                        <div class="product-card__image-wrapper">
+                            <img src="assets/images/product-7.jpg" alt="Wireless Charging Pad" class="product-card__image">
+                            <span class="product-card__badge">Hot</span>
+                        </div>
+                        <div class="product-card__content">
+                            <h3 class="product-card__title">Wireless Charging Pad</h3>
+                            <p class="product-card__category">Electronics</p>
+                            <div class="product-card__rating">
+                                <span class="rating-stars">★★★★★</span>
+                                <span class="rating-count">(289)</span>
+                            </div>
+                            <div class="product-card__footer">
+                                <div class="product-card__prices">
+                                    <span class="product-card__price">$29.99</span>
+                                </div>
+                                <button class="btn btn--sm btn--primary">Add to Cart</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Product Card 8 -->
+                    <div class="product-card">
+                        <div class="product-card__image-wrapper">
+                            <img src="assets/images/product-8.jpg" alt="USB-C Charging Cable" class="product-card__image">
+                            <span class="product-card__badge product-card__badge--sale">-15%</span>
+                        </div>
+                        <div class="product-card__content">
+                            <h3 class="product-card__title">USB-C Charging Cable</h3>
+                            <p class="product-card__category">Accessories</p>
+                            <div class="product-card__rating">
+                                <span class="rating-stars">★★★★☆</span>
+                                <span class="rating-count">(156)</span>
+                            </div>
+                            <div class="product-card__footer">
+                                <div class="product-card__prices">
+                                    <span class="product-card__price">$12.99</span>
+                                    <span class="product-card__price-original">$15.99</span>
+                                </div>
+                                <button class="btn btn--sm btn--primary">Add to Cart</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="section-footer">
+                    <button class="btn btn--secondary btn--lg">View All Products</button>
+                </div>
+            </div>
+        </section>
+
+        <!-- Newsletter Section -->
+        <section class="newsletter">
+            <div class="newsletter__container">
+                <h2 class="newsletter__title">Subscribe to Our Newsletter</h2>
+                <p class="newsletter__subtitle">Get exclusive offers, new products, and special discounts delivered to your inbox</p>
+                <form class="newsletter__form" aria-label="Newsletter subscription">
+                    <input 
+                        type="email" 
+                        class="newsletter__input" 
+                        placeholder="Enter your email address" 
+                        aria-label="Email address"
+                        required
+                    >
+                    <button type="submit" class="btn btn--primary">Subscribe</button>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer__main">
+            <div class="container">
+                <div class="footer__grid">
+                    <!-- Brand Column -->
+                    <div class="footer__column footer__column--brand">
+                        <div class="footer__brand">
+                            <svg class="footer__logo" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <path d="M3 7v10a2 2 0 002 2h14a2 2 0 002-2V7" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                                <path d="M3 7h18M8 7V5a2 2 0 012-2h4a2 2 0 012 2v2" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                                <circle cx="12" cy="13" r="2" fill="currentColor"/>
+                            </svg>
+                            <h3 class="footer__brand-name">ShopHub</h3>
+                        </div>
+                        <p class="footer__description">Your ultimate destination for premium products, incredible deals, and exceptional shopping experience.</p>
+                        <div class="footer__socials">
+                            <a href="#" class="social-link" aria-label="Facebook">
+                                <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                                    <path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/>
+                                </svg>
+                            </a>
+                            <a href="#" class="social-link" aria-label="Twitter">
+                                <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                                    <path d="M23.953 4.57a10 10 0 002.856-3.615 4.961 4.961 0 01-1.414.77 2.48 2.48 0 00.856-1.427 4.966 4.966 0 01-1.579.6 2.468 2.468 0 00-4.244 2.252 7.014 7.014 0 01-5.091-2.581 2.468 2.468 0 00.764 3.294 2.464 2.464 0 01-1.119-.278v.03a2.468 2.468 0 001.978 2.418 2.468 2.468 0 01-1.113.086 2.469 2.469 0 002.304 1.714 4.952 4.952 0 01-3.07.974 7.005 7.005 0 0010.105-6.62 4.984 4.984 0 001.226-1.273z"/>
+                                </svg>
+                            </a>
+                            <a href="#" class="social-link" aria-label="Instagram">
+                                <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                                    <rect x="2" y="2" width="20" height="20" rx="5" ry="5" fill="none" stroke="currentColor" stroke-width="2"/>
+                                    <path d="M16 11.37A4 4 0 1112.63 8 4 4 0 0116 11.37Z" fill="currentColor"/>
+                                    <circle cx="17.5" cy="6.5" r="1.5" fill="currentColor"/>
+                                </svg>
+                            </a>
+                        </div>
+                    </div>
+
+                    <!-- Quick Links -->
+                    <div class="footer__column">
+                        <h4 class="footer__title">Shop</h4>
+                        <ul class="footer__links">
+                            <li><a href="#">All Products</a></li>
+                            <li><a href="#">New Arrivals</a></li>
+                            <li><a href="#">Best Sellers</a></li>
+                            <li><a href="#">Sale Items</a></li>
+                            <li><a href="#">Gift Guide</a></li>
+                        </ul>
+                    </div>
+
+                    <!-- Customer Service -->
+                    <div class="footer__column">
+                        <h4 class="footer__title">Customer Service</h4>
+                        <ul class="footer__links">
+                            <li><a href="#">Contact Us</a></li>
+                            <li><a href="#">Shipping Info</a></li>
+                            <li><a href="#">Returns & Exchanges</a></li>
+                            <li><a href="#">FAQ</a></li>
+                            <li><a href="#">Track Order</a></li>
+                        </ul>
+                    </div>
+
+                    <!-- Company -->
+                    <div class="footer__column">
+                        <h4 class="footer__title">Company</h4>
+                        <ul class="footer__links">
+                            <li><a href="#">About Us</a></li>
+                            <li><a href="#">Blog</a></li>
+                            <li><a href="#">Careers</a></li>
+                            <li><a href="#">Press</a></li>
+                            <li><a href="#">Partners</a></li>
+                        </ul>
+                    </div>
+
+                    <!-- Legal -->
+                    <div class="footer__column">
+                        <h4 class="footer__title">Legal</h4>
+                        <ul class="footer__links">
+                            <li><a href="#">Privacy Policy</a></li>
+                            <li><a href="#">Terms of Service</a></li>
+                            <li><a href="#">Cookie Policy</a></li>
+                            <li><a href="#">Accessibility</a></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Footer Bottom -->
+        <div class="footer__bottom">
+            <div class="container">
+                <div class="footer__bottom-content">
+                    <p class="footer__copyright">&copy; 2026 ShopHub. All rights reserved.</p>
+                    <div class="footer__payments">
+                        <span class="footer__payments-label">We Accept</span>
+                        <div class="footer__payment-methods">
+                            <span class="payment-icon" title="Visa">Visa</span>
+                            <span class="payment-icon" title="Mastercard">Mastercard</span>
+                            <span class="payment-icon" title="American Express">Amex</span>
+                            <span class="payment-icon" title="PayPal">PayPal</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="js/main.js" defer></script>
+</body>
+</html>
